@@ -1,66 +1,57 @@
-# ⚔️ Weapon Swapper – Monster Hunter: Wilds Mod
+# Weapon Swapper - Monster Hunter Wilds
 
 ![REFramework](https://img.shields.io/badge/REFramework-Required-red)
 
-Set up a hotkey to instantly switch between your main weapon and your reserve weapon on demand in **Monster Hunter: Wilds** using **REFramework**. Perfect for quality‑of‑life weapon switching without having to use your Seikret.
+A REFramework mod for Monster Hunter Wilds that lets you swap weapons with a hotkey. Swap to your reserve weapon, or set up hotkeys for weapons in your equipment box, without needing your Seikret or a tent.
 
----
+## Demo
 
-## 🎬 Demo 
+[![Weapon Swapper Demo](https://img.youtube.com/vi/aUiELxYkInI/0.jpg)](https://youtu.be/aUiELxYkInI)
 
-[![Weapon Switcher Demo](https://img.youtube.com/vi/aUiELxYkInI/0.jpg)](https://youtu.be/aUiELxYkInI)
+## Features
 
----
+- Swap between your main and reserve weapon with a hotkey
+- Equip any weapon from your equipment box with its own hotkey
+- Hotkeys work with keyboard or controller, including key combinations
+- If your weapon is drawn when you swap, the new weapon gets drawn too
+- Optional setting to skip the weapon ready animation
+- Swapping is blocked in combat by default, but you can turn that off
 
-## ⚡ Features
+## Installation
 
-- 🔄 **Instant Weapon Swap** – Press a hotkey to swap between your current weapon and your reserve weapon at any time.
-- ⚙️ **Configurable Behaviour** – By default, swapping is restricted to safe situations (e.g., not in combat), but can be adjusted in the settings.  
-- ⚡ **Skip Animations** – Optional setting to skip the weapon ready animation for faster switching. 
-- 🎮 **Hotkey Support** – Assign a keyboard or controller button to trigger weapon swapping instantly.
+1. Install [REFramework](https://www.nexusmods.com/monsterhunterwilds/mods/93)
+2. Extract the zip into your Monster Hunter Wilds folder
+3. Launch the game and open the **Script Generated UI** tab in the REFramework menu
 
----
+## Usage
 
-## 🛠️ Installation
+Click **Toggle Weapon Swapper GUI** under **Script Generated UI** to open the Weapon Swapper window. The window stays open until you close it, and it only shows while the REFramework menu is open.
 
-1. Install **REFramework** ([Download Link](https://www.nexusmods.com/monsterhunterwilds/mods/93))  
-2. Extract the zip archive into your **Monster Hunter: Wilds** folder  
-3. Launch the game. Open the **Script Generated UI** tab in REFramework to access the menu.
+**Reserve weapon**
+- Click **Change Keybind** on the Reserve weapon row and press the key or button combination you want to use.
+- Press it in game to swap your main and reserve weapon. Pressing it again before the swap finishes cancels it.
 
----
+**Box weapons**
+- Pick a weapon from the dropdown and click **Add**. The list fills in when you open the menu. Use **Refresh** if you've changed your box since then.
+- Click **Change Keybind** on its row to give it a hotkey.
+- Pressing the hotkey makes that weapon your main weapon. If it's already your reserve weapon, it does a normal reserve swap instead.
+- Click **Remove** to take a weapon off the list.
 
-## 🎮 Usage
+**Settings** (in the window's Settings menu)
+- **Allow in combat** - Allow swapping during combat.
+- **Skip weapon ready animation** - Go straight to the ready stance instead of playing the draw animation.
 
-1. Open the **Script Generated UI** tab in REFramework while in‑game.  
-2. Toggle **Weapon Swapper** on if needed.  
-3. Press the configured hotkey to swap between your equipped weapon and your reserve weapon instantly.
+## Notes
 
----
+- Equipping a box weapon reloads your hunter, the same way changing equipment at the box does, so you'll see a short reload.
+- Box weapons are saved by their spot in your equipment box. If you move or sell one, its hotkey will stop working. Remove it and add it again.
+- Swapping is blocked while a facility menu is open or while you're in a tent.
 
-## ⚙️ Configuration
+## Credits
 
-- **Hotkey Bind** – Choose which key/button triggers the swap.  
-- **Allow Swap in Combat** – Toggle whether weapon swapping is allowed during combat.  
-- **Skip Weapon Ready Animation** – Enable instant equip visuals.
+Made by **Bimmr** using **REFramework**.
 
-Customize these in the **REFramework Script Generated UI** for Weapon Swapper.
+## Links
 
----
-
-## ⚠️ Notes
-
-- This mod only swaps what you already have equipped as your main and reserve.
-- Default behaviour restricts swapping to avoid potential combat issues, but this can be adjusted.
-
----
-
-## 👤 Credits
-
-Developed by **Bimmr** for **Monster Hunter: Wilds** using **REFramework**.
-
----
-
-## 🔗 Useful Links
-
-- 🔽 **Direct Mod Script:** https://raw.githubusercontent.com/Bimmr/MHWS-Weapon-Swapper/refs/heads/master/WeaponSwapper.lua  
-- 📦 **Nexus Mods Page:** https://www.nexusmods.com/monsterhunterwilds/mods/1167
+- [Nexus Mods page](https://www.nexusmods.com/monsterhunterwilds/mods/1167)
+- [GitHub](https://github.com/Bimmr/MHWS-Weapon-Swapper)
